@@ -14,7 +14,6 @@ curl --progress-bar -fL "$URL" -o "$TMP/kpm.tar.gz"
 tar -xzf "$TMP/kpm.tar.gz" -C "$TMP"
 
 sudo install -m 755 "$TMP/kpm" /usr/local/bin/kpm
-sudo install -m 755 "$TMP/libe_sqlite3.so" /usr/local/bin/libe_sqlite3.so
 sudo ldconfig
 
 echo "KPM installed successfully!"
